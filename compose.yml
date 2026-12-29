@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    container_name: spendwise-frontend
+    ports:
+      - '5173:3000'
+    environment:
+      # NEXT_PUBLIC_API_URL: browser/Axios uses this as base URL
+      # Maps to host port 5173 which forwards to the container
+      - NEXT_PUBLIC_API_URL=http://localhost:5173
+      # API_URL: used by next.config.ts rewrites for /api/:path* → API_URL/:path*
+      # Uses the backend service name on the internal Docker network
+      - API_URL=http://localhost:8090/api/v1
+      - LANDING_VIEW=true
+      - ENVIRONMENT=production
+    restart: unless-stopped
+    networks:
+      - spendwise-network
+
+networks:
+  spendwise-network:
+    driver: bridge

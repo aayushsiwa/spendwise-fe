@@ -116,6 +116,8 @@ Set `LANDING_VIEW=true` in the frontend server environment to serve the landing 
 - `constants/` — query keys and invalidation graph, API config, currency, and record constants.
 - `types/`, `utils/`, `validations/` — shared types, formatting/date helpers, and record validation.
 - `theme/` — MUI theme (light/dark/system).
+- `vitest.config.ts`, `vitest.setup.ts` — test runner, jsdom setup, and Testing Library matchers.
+- `next-sitemap.config.js` — sitemap/robots configuration used by `postbuild`.
 
 ## Code quality
 
