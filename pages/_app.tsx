@@ -9,6 +9,14 @@ import { SnackbarProvider } from '@/lib/context/Snackbar/Snackbar';
 import { ColorModeProvider } from '@/lib/context/ThemeContext';
 
 export default function App({ Component, pageProps }: AppProps) {
+  if (pageProps.landingView || pageProps.docsView) {
+    return (
+      <ColorModeProvider>
+        <Component {...pageProps} />
+      </ColorModeProvider>
+    );
+  }
+
   return (
     <SnackbarProvider>
       <ColorModeProvider>
