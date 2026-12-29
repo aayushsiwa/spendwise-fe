@@ -29,7 +29,7 @@ const BaseLayout: FC<PropsWithChildren<BaseLayoutProps>> = ({
     {
       text: 'Dashboard',
       icon: <DashboardIcon />,
-      href: '/',
+      href: '/dashboard',
     },
     {
       text: 'Analytics',

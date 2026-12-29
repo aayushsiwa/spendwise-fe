@@ -1,10 +1,8 @@
-import { Box, Grid, Paper, Stack, Typography } from '@mui/material';
+import { Box, Grid } from '@mui/material';
 import { FC } from 'react';
 
-import SpendingHeatmap from '@/lib/components/Analytics/SpendingHeatmap';
 import BudgetRadarChart from '@/lib/components/BudgetProgress/BudgetRadarChart';
 import Records from '@/lib/components/Records/Records';
-import SimpleRadarChart from '@/lib/components/Statistics/Charts/RadarChart';
 import Statistics from '@/lib/components/Statistics/Statistics';
 import Summary from '@/lib/components/Summary/Summary';
 
