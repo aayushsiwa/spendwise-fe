@@ -8,7 +8,6 @@ import {
   Flag,
   ImportExport,
   Insights,
-  Palette,
   Receipt,
   Savings,
   TrackChanges,
@@ -506,11 +505,7 @@ const Landing = () => {
                       <Typography variant="h6" sx={{ fontWeight: 600, mb: 1 }}>
                         {step.title}
                       </Typography>
-                      <Typography
-                        variant="body2"
-                        color="text.secondary"
-                        lineHeight={1.8}
-                      >
+                      <Typography variant="body2" color="text.secondary">
                         {step.description}
                       </Typography>
                     </Box>
