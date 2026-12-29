@@ -426,7 +426,7 @@ const RecordDetailDialog = ({
                   message: 'Category created successfully',
                   severity: 'success',
                 });
-              } catch (error) {
+              } catch {
                 setSnackbar({
                   message: 'Failed to create category',
                   severity: 'error',

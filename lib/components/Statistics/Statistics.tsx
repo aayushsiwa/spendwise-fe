@@ -1,5 +1,3 @@
-import { Grid } from '@mui/material';
-
 import { TRecord } from '@/types/Records';
 import { SummaryMonth } from '@/types/Summary';
 
